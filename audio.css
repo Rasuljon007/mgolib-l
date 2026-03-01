@@ -1,0 +1,55 @@
+.container {
+  width: 1210px;
+  margin: 0 auto;
+}
+.header-links {
+  display: flex;
+  list-style-type: none;
+  justify-content: space-evenly;
+  background-size: cover;
+  padding: 35px 0;
+  text-decoration-style: dashed;
+}
+.samsung-header {
+}
+.header-nav {
+    }
+    .nav-wrapper{
+      
+    }
+    .header-link {
+    display: flex;
+    justify-content: center;
+    transition: all 0.3s linear;
+    }
+    .header-link:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    }
+
+    .nav-paragraph {
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+  
+    font-weight: 600;
+  font-family: "Orbitron";
+}
+.galaxy-span {
+color: rgb(87, 7, 87);
+}
+
+
+.header-main {
+}
+.samsung-strong {
+}
+/*second-section*/
+.bacground-image{
+  background-image: url("./images/galaxy_store_section_3_pc.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   width: 300px;
+   background-color:plum;
+}

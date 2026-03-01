@@ -1,0 +1,154 @@
+.container {
+  width: 1210px;
+  margin: 0 auto;
+}
+.special {
+  margin-top: 35px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  cursor: pointer;
+}
+.special-card-img {
+  background-size: cover;
+  border-radius: inherit;
+  width: 300px;
+  height: 250px;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+.special-card-img:hover {
+  transform: scale(1.1);
+}
+a{
+  text-decoration: none;
+}
+.special-btn {
+  border-radius: 35px;
+  border: none;
+  width: 150px;
+  height: 50px;
+  background-color: hsl(134, 59%, 41%);
+  background-position: center;
+  color: azure;
+  transition: all 0.3s linear;
+  font-family: cursive;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: double;
+}
+.special-paragraph {
+  margin-top: 35px;
+  font-family: cursive;
+  cursor: pointer;
+}
+.special-btn:hover {
+  background-color: hsl(125, 69%, 45%);
+}
+.back-btn {
+  font-family: cursive;
+  text-decoration-style: none;
+  cursor: pointer;
+}
+.samsung-card-img {
+  background-size: cover;
+  border-radius: inherit;
+  width: 300px;
+  height: 250px;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+.samsung-card-img:hover {
+  transform: scale(1.1);
+}
+.samsung-paragraph {
+  margin-top: 35px;
+  font-family: cursive;
+  cursor: pointer;
+}
+.samsung-btn {
+  border-radius: 35px;
+  border: none;
+  width: 150px;
+  height: 50px;
+  background-color: hsl(134, 59%, 41%);
+  background-position: center;
+  color: azure;
+  font-family: cursive;
+  transition: all 0.3s linear;
+  cursor: pointer;
+}
+.samsung-btn:hover {
+  background-color: hsl(125, 84%, 37%);
+}
+.special-card {
+  cursor: pointer;
+  text-decoration-style: none;
+}
+
+.samsung-card {
+  background-size: cover;
+  border-radius: inherit;
+  width: 300px;
+  height: 250px;
+  transition: all 0.3s linear;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.samsung-card:hover {
+  transform: scale(1.1);
+}
+.samsung-white {
+  margin-top: 35px;
+  font-family: cursive;
+  cursor: pointer;
+}
+.samsung-white-btn {
+  border-radius: 35px;
+  border: none;
+  width: 150px;
+  height: 50px;
+  background-color: #2ba648;
+  background-position: center;
+  color: azure;
+  transition: all 0.3s linear;
+  font-family: cursive;
+  cursor: pointer;
+}
+.samsung-white-btn:hover {
+  background-color: #0eaa1b;
+}
+.special-card{
+   width: 300px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   cursor: pointer;
+}
+.btn{
+  font-family: cursive;
+  text-decoration: none;
+}
+a {
+  text-decoration: none; 
+ font-family: cursive;
+}
+.samsung{
+ font-family: cursive;
+}
+.header-links{
+  display: flex;
+  list-style-type: none;
+   margin-top: 35px;
+  
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+color: #2ba648;
+}
